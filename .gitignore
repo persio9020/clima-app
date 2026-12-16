@@ -74,3 +74,11 @@ Thumbs.db
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+# Archivos comprimidos temporales
+*.zip
+
+# Android local
+android/local.properties
+
+# Archivos del sistema
+*.iml
